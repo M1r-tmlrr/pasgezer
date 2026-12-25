@@ -37,6 +37,12 @@ Dosya imzalı olmadığı için Windows uyarı gösterebilir. Güncellemek için
 
 Windows 11 (64 bit) üzerinde geliştirildi, Windows 10'da denenmedi.
 
+## Telefon uygulaması
+
+[Releases](../../releases/latest) sayfasındaki `Selenia.apk`, telefonunu bilgisayara bağlar: fare, klavye, medya ve bildirimler. Android 8 ve üzeri.
+
+Telefon ve bilgisayar aynı Wi-Fi'de olmalı. Uygulamada **Eşleme kodu iste**'ye bas, bilgisayarda çıkan kodu gir. Eski bir Selenia uygulaması kuruluysa önce onu kaldır, imzası farklı olduğu için üstüne kurulmaz.
+
 ## Gezgin'siz mod
 
 İstersen Windows, Dosya Gezgini (`explorer.exe`) yerine Selenia ile açılır; masaüstünü, duvar kâğıdını ve simgeleri Raf gösterir.
