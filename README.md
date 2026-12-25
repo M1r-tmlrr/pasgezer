@@ -5,8 +5,7 @@
 <h1 align="center">Pasgezer</h1>
 
 <p align="center">
-  Windows'un masaüstünü ve günlük programlarını değiştiren, Rust ile yazılmış altı program. Tek kurulum dosyası.<br>
-  <i>Pas (Rust) + gezer (Gezgin)</i>
+  Windows'un masaüstünü ve günlük programlarını değiştiren, Rust ile yazılmış altı program. Tek kurulum dosyası.
 </p>
 
 <p align="center">
