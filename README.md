@@ -49,6 +49,7 @@ Telefon ve bilgisayar aynı Wi-Fi'de olmalı. Uygulamada **Eşleme kodu iste**'y
 
 - Bu mod için **altı programın hepsi gereklidir**. Varsayılan olarak kapalıdır.
 - Gezgin'i geri getirmek için: **Ctrl + Alt + Shift + E**, kalıcı olarak kapatmak için: Selenia Ayarlar > Genel.
+- Bu modda Windows, internetten inen imzasız programlar için uyarısını gösteremez. Raf ile açarsan Raf sorar. Tarayıcıdan açılmıyorsa dosyayı Raf'ta aç.
 - Yeni ve deneyseldir, az sayıda bilgisayarda denendi.
 
 ## Lisans
