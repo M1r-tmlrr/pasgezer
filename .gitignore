@@ -1,0 +1,7 @@
+# Bu depoda kaynak kod yoktur: yalnız aşağıda adı geçen dosyalar eklenebilir.
+*
+!.gitignore
+!README.md
+!LICENSE
+!docs/
+!docs/*.png

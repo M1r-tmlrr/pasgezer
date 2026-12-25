@@ -1,0 +1,30 @@
+Pasgezer — Kullanım Lisansı / License
+
+Copyright (c) 2026 Pasgezer. Tüm hakları saklıdır. All rights reserved.
+
+Pasgezer (Selenia, Raf, Perde, Kare, Satır, Kadran ve kurulum programı) kişisel
+ve ticari olmayan kullanım için ücretsiz olarak sunulur.
+
+İzin verilenler:
+  - Yayınlanan kurulum dosyalarını indirmek, kurmak ve kullanmak.
+
+İzin verilmeyenler:
+  - Yazılımı veya kurulum dosyalarını değiştirerek ya da değiştirmeden yeniden
+    dağıtmak, satmak veya kiralamak.
+  - Tersine mühendislik, kaynak koda dönüştürme (decompile) veya türev ürün
+    oluşturmak (yürürlükteki yasaların açıkça izin verdiği durumlar hariç).
+
+Üçüncü taraf bileşenler (yazı tipleri, simgeler, Rust kütüphaneleri) kendi
+lisanslarına tabidir.
+
+YAZILIM "OLDUĞU GİBİ" SUNULUR; HİÇBİR GARANTİ VERİLMEZ. Yazılımın kullanımından
+doğan hiçbir zarardan geliştirici sorumlu tutulamaz.
+
+---
+
+Pasgezer is provided free of charge for personal, non-commercial use. You may
+download, install and use the published installers. You may not redistribute,
+sell, rent, modify, reverse engineer or decompile the software except where
+applicable law expressly permits it. Third-party components
+(fonts, icons, Rust crates) remain under their own licenses. THE SOFTWARE IS
+PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
